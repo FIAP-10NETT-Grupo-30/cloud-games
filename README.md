@@ -1,3 +1,5 @@
+<!-- readme-language: pt-BR -->
+
 # Tech Challenge - FIAP Cloud Games - 10NETT - Grupo 8
 
 
